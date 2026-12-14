@@ -1,29 +1,629 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO: Add your project name and describe the actual service below. -->
-  <title>Your Project Name</title>
-  <link rel="stylesheet" href="/web/style.css">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <meta name="description"
+        content="Equally is an AI-powered educational platform for gender equality, dignity, and inclusion.">
+
+  <title>Equally | Different identities. Equal dignity.</title>
+
+  <link rel="stylesheet" href="/web/style.css?v=equally2026">
   <script src="/web/chat.js" defer></script>
 </head>
+
 <body>
+
+  <!-- REUSABLE SVG ICONS -->
+
+  <svg xmlns="http://www.w3.org/2000/svg"
+       style="display:none"
+       aria-hidden="true">
+
+    <symbol id="icon-chat" viewBox="0 0 24 24">
+      <path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l2.2-4A8.5 8.5 0 1 1 21 11.5Z"/>
+    </symbol>
+
+    <symbol id="icon-scale" viewBox="0 0 24 24">
+      <path d="M12 3v18M7 21h10M3 7h18M6 7l-4 8h8L6 7ZM18 7l-4 8h8l-4-8Z"/>
+    </symbol>
+
+    <symbol id="icon-bias" viewBox="0 0 24 24">
+      <circle cx="10" cy="10" r="6"/>
+      <path d="m15 15 6 6M7 10h6M10 7v6"/>
+    </symbol>
+
+    <symbol id="icon-people" viewBox="0 0 24 24">
+      <circle cx="9" cy="7" r="3"/>
+      <circle cx="18" cy="8" r="2.5"/>
+      <path d="M2 21v-3a7 7 0 0 1 14 0v3M17 14a5 5 0 0 1 5 5v2"/>
+    </symbol>
+
+    <symbol id="icon-book" viewBox="0 0 24 24">
+      <path d="M12 5v16M12 5C8 2 5 3 2 4v15c4-1 7-1 10 2 3-3 6-3 10-2V4c-3-1-6-2-10 1Z"/>
+    </symbol>
+
+    <symbol id="icon-heart" viewBox="0 0 24 24">
+      <path d="M12 21 3.5 12.5a5 5 0 0 1 7-7L12 7l1.5-1.5a5 5 0 0 1 7 7Z"/>
+    </symbol>
+
+    <symbol id="icon-arrow" viewBox="0 0 24 24">
+      <path d="M4 12h16m-6-6 6 6-6 6"/>
+    </symbol>
+
+  </svg>
+
+  <!-- HEADER -->
+
+  <header class="site-header">
+
+    <a class="brand" href="#home"
+       aria-label="Equally home">
+
+      <svg class="brand-mark"
+           viewBox="0 0 48 48"
+           aria-hidden="true">
+
+        <circle cx="18" cy="24" r="13"
+                fill="none"
+                stroke="#61766D"
+                stroke-width="3"/>
+
+        <circle cx="30" cy="24" r="13"
+                fill="none"
+                stroke="#A67D69"
+                stroke-width="3"/>
+
+        <path d="M19 21h10M19 27h10"
+              stroke="#303532"
+              stroke-width="2.5"
+              stroke-linecap="round"/>
+
+      </svg>
+
+      <span>Equally</span>
+
+    </a>
+
+    <nav class="main-nav"
+         aria-label="Main navigation">
+
+      <a href="#home">Home</a>
+      <a href="#explore">Explore</a>
+      <a href="#about">About</a>
+      <a href="#conversation"
+         class="nav-cta">Start a conversation</a>
+
+    </nav>
+
+  </header>
+
   <main>
-    <header>
-      <div>
-        <h1>Your Project Name</h1>
-        <p>Describe what your chatbot helps users do.</p>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero container" id="home">
+
+      <div class="hero-content">
+
+        <p class="eyebrow">
+          SDG 05 / GENDER EQUALITY
+        </p>
+
+        <h1>
+          Different identities.
+          <em>Equal dignity.</em>
+        </h1>
+
+        <p class="hero-description">
+          Beyond labels, stereotypes, and expectations.
+          A space for meaningful conversations about
+          gender, identity, fairness, and inclusion.
+        </p>
+
+        <div class="hero-actions">
+
+          <a href="#conversation"
+             class="primary-button">
+
+            Start a conversation
+
+            <svg class="icon" aria-hidden="true">
+              <use href="#icon-arrow"></use>
+            </svg>
+
+          </a>
+
+          <a href="#explore"
+             class="text-link">
+            Explore our topics
+          </a>
+
+        </div>
+
+        <p class="hero-note">
+          A space to learn, reflect, and understand.
+        </p>
+
       </div>
-      <button type="button" id="reset" disabled>New conversation</button>
-    </header>
-    <p id="status" role="status">Connecting…</p>
-    <section id="messages" aria-label="Conversation" aria-live="polite"></section>
-    <form id="chat">
-      <label for="message">Your message</label>
-      <textarea id="message" rows="2" maxlength="1500" required></textarea>
-      <button id="send" disabled>Send</button>
-    </form>
+
+      <!-- ORIGINAL SVG ILLUSTRATION -->
+
+      <div class="hero-art">
+
+        <svg viewBox="0 0 480 400"
+             role="img"
+             aria-labelledby="art-title">
+
+          <title id="art-title">
+            Abstract interconnected human figures
+            surrounding an equality symbol
+          </title>
+
+          <rect width="480" height="400"
+                fill="#e8e0d5"/>
+
+          <circle cx="240" cy="200" r="165"
+                  fill="none"
+                  stroke="#c8c5b9"
+                  stroke-width="1.5"/>
+
+          <circle cx="240" cy="200" r="185"
+                  fill="none"
+                  stroke="#d2c8bc"
+                  stroke-width="1.5"
+                  stroke-dasharray="4 9"/>
+
+          <!-- Human figure one -->
+
+          <circle cx="157" cy="113" r="48"
+                  fill="#a67d69"/>
+
+          <path d="M53 348
+                   C53 235 75 180 157 180
+                   C239 180 261 235 261 348Z"
+                fill="#a67d69"/>
+
+          <!-- Human figure two -->
+
+          <circle cx="323" cy="113" r="48"
+                  fill="#61766d"/>
+
+          <path d="M219 348
+                   C219 235 241 180 323 180
+                   C405 180 427 235 427 348Z"
+                fill="#61766d"/>
+
+          <!-- Shared identity -->
+
+          <circle cx="240" cy="240" r="76"
+                  fill="#f5f3ee"
+                  stroke="#303532"
+                  stroke-width="3"/>
+
+          <path d="M207 226h66M207 254h66"
+                stroke="#303532"
+                stroke-width="10"
+                stroke-linecap="round"/>
+
+          <path d="M38 49h24M50 37v24
+                   M417 53h24M429 41v24"
+                stroke="#777e71"
+                stroke-width="2"/>
+
+        </svg>
+
+        <div class="art-caption">
+          <span>01 â€” HUMANITY</span>
+          <span>Equal in worth.</span>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ADVOCACY STRIP -->
+
+    <section class="principles"
+             aria-label="Our principles">
+
+      <span>Equal rights</span>
+      <span class="separator"></span>
+
+      <span>Equal opportunities</span>
+      <span class="separator"></span>
+
+      <span>Equal respect</span>
+      <span class="separator"></span>
+
+      <span>Equal dignity</span>
+
+    </section>
+
+    <!-- EXPLORE SECTION -->
+
+    <section class="explore container" id="explore">
+
+      <div class="section-heading">
+
+        <div>
+          <p class="eyebrow">LEARN / REFLECT / UNDERSTAND</p>
+          <h2>Understanding starts here.</h2>
+        </div>
+
+        <p>
+          Explore different perspectives through
+          education and respectful dialogue.
+        </p>
+
+      </div>
+
+      <div class="topic-grid">
+
+        <button class="topic-card sage"
+                type="button"
+                data-prompt="What does feminism really mean, and how does it relate to gender equality?">
+
+          <span class="topic-number">01</span>
+
+          <svg class="icon" aria-hidden="true">
+            <use href="#icon-chat"></use>
+          </svg>
+
+          <h3>Open Conversations</h3>
+
+          <p>
+            Ask difficult questions without
+            fear of judgment.
+          </p>
+
+          <span class="topic-action">
+            Start talking â†’
+          </span>
+
+        </button>
+
+        <button class="topic-card clay"
+                type="button"
+                data-prompt="Help me understand gender-related rights and legal protections in the Philippines.">
+
+          <span class="topic-number">02</span>
+
+          <svg class="icon" aria-hidden="true">
+            <use href="#icon-scale"></use>
+          </svg>
+
+          <h3>Know Your Rights</h3>
+
+          <p>
+            Understand laws, protections,
+            and proposed equality legislation.
+          </p>
+
+          <span class="topic-action">
+            Explore rights â†’
+          </span>
+
+        </button>
+
+        <button class="topic-card stone"
+                type="button"
+                data-prompt="Help me identify and understand harmful gender stereotypes in everyday life.">
+
+          <span class="topic-number">03</span>
+
+          <svg class="icon" aria-hidden="true">
+            <use href="#icon-bias"></use>
+          </svg>
+
+          <h3>Challenge the Bias</h3>
+
+          <p>
+            Recognize prejudice, misogyny,
+            misandry, and harmful assumptions.
+          </p>
+
+          <span class="topic-action">
+            Examine stereotypes â†’
+          </span>
+
+        </button>
+
+        <button class="topic-card stone"
+                type="button"
+                data-prompt="Explain how restrictive gender expectations can affect people differently.">
+
+          <span class="topic-number">04</span>
+
+          <svg class="icon" aria-hidden="true">
+            <use href="#icon-people"></use>
+          </svg>
+
+          <h3>Different Perspectives</h3>
+
+          <p>
+            Understand experiences beyond
+            your own through reflection.
+          </p>
+
+          <span class="topic-action">
+            Explore perspectives â†’
+          </span>
+
+        </button>
+
+        <button class="topic-card sage"
+                type="button"
+                data-prompt="What are some common misconceptions about feminism and gender equality?">
+
+          <span class="topic-number">05</span>
+
+          <svg class="icon" aria-hidden="true">
+            <use href="#icon-book"></use>
+          </svg>
+
+          <h3>Myth vs. Fact</h3>
+
+          <p>
+            Separate common misconceptions
+            from evidence-based information.
+          </p>
+
+          <span class="topic-action">
+            Discover the facts â†’
+          </span>
+
+        </button>
+
+        <button class="topic-card clay"
+                type="button"
+                data-prompt="Explain SOGIESC and LGBTQIA+ inclusion in a respectful and accessible way.">
+
+          <span class="topic-number">06</span>
+
+          <svg class="icon" aria-hidden="true">
+            <use href="#icon-heart"></use>
+          </svg>
+
+          <h3>Identity & Inclusion</h3>
+
+          <p>
+            Learn about gender diversity,
+            SOGIESC, and LGBTQIA+ experiences.
+          </p>
+
+          <span class="topic-action">
+            Learn about inclusion â†’
+          </span>
+
+        </button>
+
+      </div>
+
+    </section>
+
+    <!-- ABOUT EQUALLY -->
+
+    <section class="about-section" id="about">
+
+      <div class="about-content container">
+
+        <div>
+          <p class="eyebrow">WHAT WE BELIEVE</p>
+
+          <h2>
+            Equality is not a competition.
+          </h2>
+
+          <p class="about-emphasis">
+            It is about dignity, fairness,
+            and opportunity.
+          </p>
+        </div>
+
+        <div class="about-description">
+
+          <p>
+            Equally supports Sustainable Development
+            Goal 5: achieving gender equality and
+            empowering all women and girls.
+          </p>
+
+          <p>
+            We also explore how harmful gender
+            expectations affect men, boys, and
+            LGBTQIA+ individuals.
+          </p>
+
+          <p>
+            Understanding one person's experiences
+            does not require dismissing another's.
+          </p>
+
+          <a href="https://sdgs.un.org/goals/goal5"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="text-link">
+            Learn more about SDG 5 â†’
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- AI CONVERSATION -->
+
+    <section class="conversation-section container"
+             id="conversation">
+
+      <div class="section-heading">
+
+        <div>
+          <p class="eyebrow">THE CONVERSATION ROOM</p>
+          <h2>Let's talk.</h2>
+        </div>
+
+        <p>
+          No assumptions. No judgment.
+          Just a willingness to understand.
+        </p>
+
+      </div>
+
+      <div class="chat-layout">
+
+        <aside class="chat-sidebar">
+
+          <p class="eyebrow">START SOMEWHERE</p>
+
+          <h3>Conversation starters</h3>
+
+          <button type="button"
+                  class="starter"
+                  data-prompt="Does feminism mean women should be superior to men?">
+            What does feminism really mean?
+          </button>
+
+          <button type="button"
+                  class="starter"
+                  data-prompt="How can gender stereotypes affect men's well-being?">
+            Can men experience gender discrimination?
+          </button>
+
+          <button type="button"
+                  class="starter"
+                  data-prompt="What does SOGIESC mean?">
+            Understanding SOGIESC
+          </button>
+
+          <button type="button"
+                  class="starter"
+                  data-prompt="What is the proposed SOGIESC Equality Bill in the Philippines? Distinguish proposals from enacted laws.">
+            Understanding the SOGIESC Equality Bill
+          </button>
+
+          <div class="privacy-note">
+
+            <h4>A thoughtful space</h4>
+
+            <p>
+              You do not need to disclose your
+              identity or personal experiences
+              to ask a question.
+            </p>
+
+            <p>
+              Avoid sharing sensitive personal
+              information.
+            </p>
+
+          </div>
+
+        </aside>
+
+        <div class="chat-panel">
+
+          <div class="chat-header">
+
+            <div class="assistant-identity">
+
+              <div class="assistant-avatar"
+                   aria-hidden="true">=</div>
+
+              <div>
+                <h3>Equally</h3>
+                <p>AI education companion</p>
+              </div>
+
+            </div>
+
+            <button type="button"
+                    id="reset"
+                    disabled>
+              + New conversation
+            </button>
+
+          </div>
+
+          <p id="status" role="status">
+            Connecting...
+          </p>
+
+          <section id="messages"
+                   aria-label="Conversation"
+                   aria-live="polite">
+          </section>
+
+          <form id="chat">
+
+            <label for="message">
+              What would you like to understand?
+            </label>
+
+            <div class="message-input">
+
+              <textarea id="message"
+                        rows="2"
+                        maxlength="1500"
+                        placeholder="Start with a question..."
+                        required></textarea>
+
+              <button id="send"
+                      type="submit"
+                      disabled>
+
+                Send
+
+                <svg class="icon"
+                     aria-hidden="true">
+                  <use href="#icon-arrow"></use>
+                </svg>
+
+              </button>
+
+            </div>
+
+            <p class="disclaimer">
+              Equally may make mistakes.
+              Verify important information with
+              reliable sources. Educational information
+              is not professional legal advice.
+            </p>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </section>
+
   </main>
+
+  <!-- FOOTER -->
+
+  <footer class="site-footer">
+
+    <div class="footer-content container">
+
+      <div>
+        <h2>Equally</h2>
+        <p>Different identities. Equal dignity.</p>
+      </div>
+
+      <div>
+        <p>DS314 â€” Introduction to Generative AI</p>
+        <p>SDG 5 â€” Gender Equality</p>
+        <p>2026 Academic Project</p>
+      </div>
+
+    </div>
+
+  </footer>
+
 </body>
 </html>
