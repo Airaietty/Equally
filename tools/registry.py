@@ -1,10 +1,16 @@
-"""Declare each callable tool once. Its schema also validates incoming arguments."""
+"""Tool registry for Equally."""
 
 from dataclasses import dataclass
 from typing import Callable
 
-from pydantic import BaseModel
+from pydantic import BaseModel, ConfigDict, Field
 
+from tools.retrieval import search
+
+
+# ==========================================
+# ORIGINAL TOOL STRUCTURE
+# ==========================================
 
 @dataclass(frozen=True)
 class Tool:
@@ -20,13 +26,61 @@ class Tool:
         }
 
 
-# TODO: For each project tool, put its implementation in tools/, write its input
-# model, import the function here, and add one Tool entry. Use function parameter
-# names that match the input fields. Return small, JSON-compatible results.
-# Start with read-only tools. For actions that change data, enforce permission
-# and confirmation in Python before performing the action.
-# Use the exposed tool name as each dictionary key. Each value must be a Tool
-# with a description, a Pydantic input model, and your implementation function.
-# Define input models with extra="forbid", validate required fields, and match
-# field names to the function's parameters.
-TOOLS: dict[str, Tool] = {}
+# ==========================================
+# KNOWLEDGE SEARCH INPUT VALIDATION
+# ==========================================
+
+class SearchInput(BaseModel):
+
+    model_config = ConfigDict(
+        extra="forbid",
+        str_strip_whitespace=True
+    )
+
+    query: str = Field(
+        min_length=1,
+        max_length=500,
+        description=(
+            "A focused search query about gender "
+            "equality, feminism, gender stereotypes, "
+            "misogyny, misandry, LGBTQIA+ inclusion, "
+            "SOGIESC, Philippine laws, proposed "
+            "equality legislation, or SDG 5."
+        )
+    )
+
+
+# ==========================================
+# AVAILABLE TOOLS
+# ==========================================
+
+TOOLS: dict[str, Tool] = {
+
+    "search_knowledge": Tool(
+
+        description=(
+            "Search Equally's curated educational "
+            "knowledge base for relevant information "
+            "about gender equality, feminism, "
+            "gender bias, LGBTQIA+ inclusion, "
+            "SOGIESC, Philippine gender-related "
+            "laws, and Sustainable Development "
+            "Goal 5. "
+            "Returns relevant passages, source names, "
+            "reference URLs, and legal classifications "
+            "when available. "
+            "Use before answering questions about "
+            "these topics. "
+            "An empty result means no useful match "
+            "was found. "
+            "This tool does not provide live legal "
+            "or legislative updates."
+        ),
+
+        inputs=SearchInput,
+
+        run=search
+
+    ),
+
+}

@@ -1,0 +1,208 @@
+[
+  {
+    "id": "EQ001",
+    "category": "Gender Equality",
+    "title": "Understanding Gender Equality",
+    "keywords": ["equality", "gender equality", "equal rights", "fairness", "opportunities", "pagkakapantay-pantay"],
+    "content": "Gender equality means that a person's rights, responsibilities, and opportunities should not be determined by gender. It does not require everyone to have identical identities, interests, or experiences. It requires equal dignity and fair access to opportunities.",
+    "data_type": "factual",
+    "source": "UNESCO - Gender Equality Glossary",
+    "url": "https://whc.unesco.org/en/glossary/251"
+  },
+  {
+    "id": "EQ002",
+    "category": "Gender Equality",
+    "title": "Equality versus Equity",
+    "keywords": ["equality", "equity", "fairness", "equal treatment", "barriers"],
+    "content": "Equality concerns equal rights and opportunities. Equity considers existing disadvantages and different needs when determining what support is necessary. Addressing unequal barriers can help people achieve genuinely equal opportunities.",
+    "data_type": "factual",
+    "source": "United Nations Statistics Division - Gender Glossary",
+    "url": "https://mdgs.un.org/wiki/spaces/genderstatmanual/pages/79009628/Glossary%2Bof%2Bterms"
+  },
+  {
+    "id": "EQ003",
+    "category": "Gender Equality",
+    "title": "Understanding Feminism",
+    "keywords": ["feminism", "feminist", "women's rights", "female superiority", "man hating", "equality"],
+    "content": "Feminism encompasses ideas and movements seeking gender equality and advancing women's rights. It does not inherently advocate female superiority or hostility toward men. Different feminist traditions may disagree about particular issues while sharing concerns about unjust gender inequalities.",
+    "data_type": "factual",
+    "source": "National Library of Medicine - MeSH: Feminism",
+    "url": "https://ncbi.nlm.nih.gov/mesh/68019513"
+  },
+  {
+    "id": "BIAS001",
+    "category": "Gender Bias",
+    "title": "Misogyny",
+    "keywords": ["misogyny", "misogynist", "sexism", "hatred of women", "women", "female discrimination"],
+    "content": "Misogyny refers to hostility, hatred, or contempt directed toward women. It can appear through degrading language, harassment, or beliefs that women are inherently inferior. Disagreement with an individual woman does not automatically constitute misogyny.",
+    "data_type": "factual",
+    "source": "American Psychological Association - Dictionary of Psychology",
+    "url": "https://dictionary.apa.org/misogyny"
+  },
+  {
+    "id": "BIAS002",
+    "category": "Gender Bias",
+    "title": "Misandry",
+    "keywords": ["misandry", "misandrist", "hatred of men", "men", "male discrimination", "all men"],
+    "content": "Misandry refers to hostility, hatred, or contempt toward men. Criticizing harmful behavior or discussing structural gender inequality is not automatically misandry. Equally encourages criticism of specific actions rather than collective hostility toward an entire gender.",
+    "data_type": "factual",
+    "source": "American Psychological Association - Dictionary of Psychology",
+    "url": "https://dictionary.apa.org/misandry"
+  },
+  {
+    "id": "BIAS003",
+    "category": "Gender Bias",
+    "title": "Gender Stereotypes and Social Roles",
+    "keywords": ["gender stereotypes", "gender roles", "stereotypes", "masculine", "feminine", "expectations", "sexism"],
+    "content": "Gender stereotypes are generalized assumptions about how people should behave based on gender. These expectations may limit educational choices, careers, family responsibilities, and personal expression. Individual abilities and interests should not be judged solely through gender stereotypes.",
+    "data_type": "factual",
+    "source": "United Nations Statistics Division - Gender Glossary",
+    "url": "https://mdgs.un.org/wiki/spaces/genderstatmanual/pages/79009628/Glossary%2Bof%2Bterms"
+  },
+  {
+    "id": "BIAS004",
+    "category": "Gender Bias",
+    "title": "Harmful Masculinity Expectations",
+    "keywords": ["masculinity", "toxic masculinity", "men", "boys", "crying", "emotions", "mental health", "man up"],
+    "content": "Rigid expectations about masculinity can discourage boys and men from expressing vulnerability or seeking help. Some expectations encourage unnecessary risk-taking and harmful behavior. Masculinity itself is not inherently harmful; the concern is with restrictive norms that damage well-being.",
+    "data_type": "factual",
+    "source": "World Health Organization - Gender and Health",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/gender-and-health"
+  },
+  {
+    "id": "BIAS005",
+    "category": "Gender Bias",
+    "title": "Structural Gender Discrimination",
+    "keywords": ["structural inequality", "systemic discrimination", "patriarchy", "gender discrimination", "institutions", "employment"],
+    "content": "Gender inequality can be reinforced through institutional practices, social expectations, and barriers to resources or decision-making. Individual prejudice and structural inequality are related but distinct concepts. Different groups may experience different forms and levels of disadvantage.",
+    "data_type": "factual",
+    "source": "United Nations Statistics Division - Gender Glossary",
+    "url": "https://mdgs.un.org/wiki/spaces/genderstatmanual/pages/79009628/Glossary%2Bof%2Bterms"
+  },
+  {
+    "id": "ID001",
+    "category": "Identity and Inclusion",
+    "title": "Understanding SOGIESC",
+    "keywords": ["sogie", "sogiesc", "lgbtq", "lgbtqia", "identity", "orientation", "expression", "sex characteristics"],
+    "content": "SOGIESC stands for sexual orientation, gender identity, gender expression, and sex characteristics. These describe distinct aspects of human diversity. Everyone has characteristics related to SOGIESC, including heterosexual and cisgender people. SOGIESC is not another word for LGBTQIA+.",
+    "data_type": "factual",
+    "source": "UNAIDS - Terminology Guidelines 2024",
+    "url": "https://www.unaids.org/sites/default/files/media_asset/2024-terminology-guidelines_en.pdf"
+  },
+  {
+    "id": "ID002",
+    "category": "Identity and Inclusion",
+    "title": "Sexual Orientation",
+    "keywords": ["sexual orientation", "gay", "lesbian", "bisexual", "heterosexual", "asexual", "attraction"],
+    "content": "Sexual orientation describes patterns of emotional, romantic, or sexual attraction, including the possibility of experiencing little or no sexual attraction. Sexual orientation is distinct from gender identity and cannot reliably be inferred from appearance or clothing.",
+    "data_type": "factual",
+    "source": "UNAIDS - Terminology Guidelines 2024",
+    "url": "https://www.unaids.org/sites/default/files/media_asset/2024-terminology-guidelines_en.pdf"
+  },
+  {
+    "id": "ID003",
+    "category": "Identity and Inclusion",
+    "title": "Gender Identity",
+    "keywords": ["gender identity", "transgender", "cisgender", "nonbinary", "non-binary", "gender diversity"],
+    "content": "Gender identity is a person's internal understanding of their gender. A person's gender identity may or may not correspond to the sex assigned at birth. Gender identity is different from sexual orientation and gender expression.",
+    "data_type": "factual",
+    "source": "World Health Organization - Gender",
+    "url": "https://www.who.int/health-topics/gender"
+  },
+  {
+    "id": "ID004",
+    "category": "Identity and Inclusion",
+    "title": "Gender Expression and Sex Characteristics",
+    "keywords": ["gender expression", "sex characteristics", "intersex", "clothing", "appearance", "expression"],
+    "content": "Gender expression concerns how a person presents aspects of gender through appearance, communication, or behavior. Sex characteristics concern physical and biological traits. Intersex describes variations in sex characteristics. These concepts are distinct from sexual orientation and gender identity.",
+    "data_type": "factual",
+    "source": "UNAIDS - Terminology Guidelines 2024",
+    "url": "https://www.unaids.org/sites/default/files/media_asset/2024-terminology-guidelines_en.pdf"
+  },
+  {
+    "id": "ID005",
+    "category": "Identity and Inclusion",
+    "title": "Respectful and Inclusive Communication",
+    "keywords": ["inclusive language", "pronouns", "respect", "inclusion", "gender neutral", "communication"],
+    "content": "Gender-inclusive communication avoids unnecessary stereotypes and discriminatory expressions. Use respectful forms of address, avoid assuming someone's identity, and consider whether gender is relevant to the conversation. Inclusive communication helps people participate without unnecessary exclusion.",
+    "data_type": "factual",
+    "source": "United Nations - Guidelines for Gender-Inclusive Language",
+    "url": "https://www.un.org/en/gender-inclusive-language/guidelines.shtml"
+  },
+  {
+    "id": "LAW001",
+    "category": "Philippine Laws",
+    "title": "Magna Carta of Women - Republic Act 9710",
+    "keywords": ["ra 9710", "9710", "magna carta of women", "women's rights", "philippines", "law"],
+    "content": "Republic Act No. 9710 is an enacted Philippine law approved in 2009. It provides a comprehensive framework for women's human rights, addresses discrimination, and promotes substantive equality, particularly for marginalized women. It establishes responsibilities for government institutions in protecting women's rights.",
+    "data_type": "factual",
+    "legal_status": "enacted_law",
+    "source": "LawPhil - Republic Act No. 9710",
+    "url": "https://lawphil.net/statutes/repacts/ra2009/ra_9710_2009.html"
+  },
+  {
+    "id": "LAW002",
+    "category": "Philippine Laws",
+    "title": "Safe Spaces Act - Republic Act 11313",
+    "keywords": ["ra 11313", "11313", "safe spaces act", "bawal bastos", "catcalling", "sexual harassment", "homophobia", "transphobia"],
+    "content": "Republic Act No. 11313 is an enacted Philippine law approved in 2019. It addresses gender-based sexual harassment in public spaces, online environments, workplaces, and educational or training institutions. Covered conduct can include catcalling and specified sexist, homophobic, transphobic, or misogynistic remarks. Its protections are not limited to women.",
+    "data_type": "factual",
+    "legal_status": "enacted_law",
+    "source": "LawPhil - Republic Act No. 11313",
+    "url": "https://lawphil.net/statutes/repacts/ra2019/ra_11313_2019.html"
+  },
+  {
+    "id": "LAW003",
+    "category": "Philippine Laws",
+    "title": "Anti-Violence Against Women and Their Children Act",
+    "keywords": ["ra 9262", "9262", "vawc", "domestic violence", "abuse", "protection order", "women and children"],
+    "content": "Republic Act No. 9262 is an enacted Philippine law approved in 2004. It addresses physical, sexual, psychological, and economic abuse against women and their children within relationships specified by the law. It provides remedies including protection orders. Its specific legal coverage should not be confused with all forms of domestic violence.",
+    "data_type": "factual",
+    "legal_status": "enacted_law",
+    "source": "LawPhil - Republic Act No. 9262",
+    "url": "https://lawphil.net/statutes/repacts/ra2004/ra_9262_2004.html"
+  },
+  {
+    "id": "LAW004",
+    "category": "Philippine Laws",
+    "title": "Anti-Sexual Harassment Act - Republic Act 7877",
+    "keywords": ["ra 7877", "7877", "sexual harassment", "workplace", "school", "authority", "employment"],
+    "content": "Republic Act No. 7877 is an enacted Philippine law approved in 1995. It prohibits sexual harassment in employment, education, and training settings under circumstances involving authority, influence, or moral ascendancy as specified by the law. The Safe Spaces Act subsequently introduced additional protections against gender-based sexual harassment.",
+    "data_type": "factual",
+    "legal_status": "enacted_law",
+    "source": "LawPhil - Republic Act No. 7877",
+    "url": "https://lawphil.net/statutes/repacts/ra1995/ra_7877_1995.html"
+  },
+  {
+    "id": "LAW005",
+    "category": "Philippine Laws",
+    "title": "Proposed SOGIESC Equality Act",
+    "keywords": ["sogie bill", "sogiesc bill", "equality bill", "senate bill 218", "sbn 218", "anti-discrimination", "lgbtq rights"],
+    "content": "Senate Bill No. 218 of the Philippine 20th Congress was filed on July 7, 2025, under the title SOGIESC Equality Act. It is a legislative proposal concerning discrimination based on sexual orientation, gender identity, gender expression, or sex characteristics. Its filing does not establish that it has become law. Consult the official legislative record for its current status. Discuss its provisions and relevant perspectives fairly without misrepresenting the proposal.",
+    "data_type": "factual",
+    "legal_status": "legislative_proposal",
+    "source_checked": "2026-12-14",
+    "source": "Senate of the Philippines - Senate Bill No. 218, 20th Congress",
+    "url": "https://senate.gov.ph/legislative-documents/bills/595636?congress=20th+Congress&documentType=Bill"
+  },
+  {
+    "id": "SDG001",
+    "category": "Sustainable Development",
+    "title": "United Nations Sustainable Development Goal 5",
+    "keywords": ["sdg 5", "gender equality", "sustainable development", "women empowerment", "united nations"],
+    "content": "Sustainable Development Goal 5 focuses on achieving gender equality and empowering women and girls. Its targets address discrimination, gender-based violence, harmful practices, access to resources, leadership opportunities, and related legal and policy reforms.",
+    "data_type": "factual",
+    "source": "United Nations - Sustainable Development Goal 5",
+    "url": "https://sdgs.un.org/goals/goal5"
+  },
+  {
+    "id": "SDG002",
+    "category": "Sustainable Development",
+    "title": "Shared Responsibilities and Equal Leadership",
+    "keywords": ["unpaid care", "housework", "parenting", "leadership", "equal opportunities", "caregiving", "sdg targets"],
+    "content": "SDG Target 5.4 encourages recognition of unpaid care work and shared responsibilities within households and families. Target 5.5 promotes women's meaningful participation and equal access to leadership in public, political, and economic life. These targets recognize the importance of addressing barriers to participation.",
+    "data_type": "factual",
+    "source": "United Nations - SDG 5 Targets 5.4 and 5.5",
+    "url": "https://sdgs.un.org/goals/goal5"
+  }
+]
