@@ -1,0 +1,98 @@
+[
+  {
+    "id": "LAW001",
+    "category": "Philippine Laws",
+    "title": "Magna Carta of Women - Republic Act 9710",
+    "keywords": [
+      "ra 9710",
+      "9710",
+      "magna carta of women",
+      "women's rights",
+      "philippines",
+      "law"
+    ],
+    "content": "Republic Act No. 9710 is an enacted Philippine law approved in 2009. It provides a comprehensive framework for women's human rights, addresses discrimination, and promotes substantive equality, particularly for marginalized women. It establishes responsibilities for government institutions in protecting women's rights.",
+    "data_type": "factual",
+    "legal_status": "enacted_law",
+    "source": "LawPhil - Republic Act No. 9710",
+    "url": "https://lawphil.net/statutes/repacts/ra2009/ra_9710_2009.html"
+  },
+  {
+    "id": "LAW002",
+    "category": "Philippine Laws",
+    "title": "Safe Spaces Act - Republic Act 11313",
+    "keywords": [
+      "ra 11313",
+      "11313",
+      "safe spaces act",
+      "bawal bastos",
+      "catcalling",
+      "sexual harassment",
+      "homophobia",
+      "transphobia"
+    ],
+    "content": "Republic Act No. 11313 is an enacted Philippine law approved in 2019. It addresses gender-based sexual harassment in public spaces, online environments, workplaces, and educational or training institutions. Covered conduct can include catcalling and specified sexist, homophobic, transphobic, or misogynistic remarks. Its protections are not limited to women.",
+    "data_type": "factual",
+    "legal_status": "enacted_law",
+    "source": "LawPhil - Republic Act No. 11313",
+    "url": "https://lawphil.net/statutes/repacts/ra2019/ra_11313_2019.html"
+  },
+  {
+    "id": "LAW003",
+    "category": "Philippine Laws",
+    "title": "Anti-Violence Against Women and Their Children Act",
+    "keywords": [
+      "ra 9262",
+      "9262",
+      "vawc",
+      "domestic violence",
+      "abuse",
+      "protection order",
+      "women and children"
+    ],
+    "content": "Republic Act No. 9262 is an enacted Philippine law approved in 2004. It addresses physical, sexual, psychological, and economic abuse against women and their children within relationships specified by the law. It provides remedies including protection orders. Its specific legal coverage should not be confused with all forms of domestic violence.",
+    "data_type": "factual",
+    "legal_status": "enacted_law",
+    "source": "LawPhil - Republic Act No. 9262",
+    "url": "https://lawphil.net/statutes/repacts/ra2004/ra_9262_2004.html"
+  },
+  {
+    "id": "LAW004",
+    "category": "Philippine Laws",
+    "title": "Anti-Sexual Harassment Act - Republic Act 7877",
+    "keywords": [
+      "ra 7877",
+      "7877",
+      "sexual harassment",
+      "workplace",
+      "school",
+      "authority",
+      "employment"
+    ],
+    "content": "Republic Act No. 7877 is an enacted Philippine law approved in 1995. It prohibits sexual harassment in employment, education, and training settings under circumstances involving authority, influence, or moral ascendancy as specified by the law. The Safe Spaces Act subsequently introduced additional protections against gender-based sexual harassment.",
+    "data_type": "factual",
+    "legal_status": "enacted_law",
+    "source": "LawPhil - Republic Act No. 7877",
+    "url": "https://lawphil.net/statutes/repacts/ra1995/ra_7877_1995.html"
+  },
+  {
+    "id": "LAW005",
+    "category": "Philippine Laws",
+    "title": "Proposed SOGIESC Equality Act",
+    "keywords": [
+      "sogie bill",
+      "sogiesc bill",
+      "equality bill",
+      "senate bill 218",
+      "sbn 218",
+      "anti-discrimination",
+      "lgbtq rights"
+    ],
+    "content": "Senate Bill No. 218 of the Philippine 20th Congress was filed on July 7, 2025, under the title SOGIESC Equality Act. It is a legislative proposal concerning discrimination based on sexual orientation, gender identity, gender expression, or sex characteristics. Its filing does not establish that it has become law. Consult the official legislative record for its current status. Discuss its provisions and relevant perspectives fairly without misrepresenting the proposal.",
+    "data_type": "factual",
+    "legal_status": "legislative_proposal",
+    "source_checked": "2026-12-14",
+    "source": "Senate of the Philippines - Senate Bill No. 218, 20th Congress",
+    "url": "https://senate.gov.ph/legislative-documents/bills/595636?congress=20th+Congress&documentType=Bill"
+  }
+]

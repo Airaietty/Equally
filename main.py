@@ -17,6 +17,9 @@ from agent.prompt import SYSTEM_PROMPT
 from agent.workflow import reply
 
 app = FastAPI(title="DS314 Chatbot Starter")
+
+from tools.activities_api import router as activities_router
+app.include_router(activities_router)
 app.mount("/web", StaticFiles(directory=ROOT / "web"), name="web")
 COOKIE = "ds314_session"
 
